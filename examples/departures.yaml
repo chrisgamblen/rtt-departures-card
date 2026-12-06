@@ -1,0 +1,6 @@
+type: custom:rtt-departures-card
+entity: sensor.your_rtt_departures
+title: Audley End → Liverpool Street
+rows: 3
+show_details: true
+show_platform: false
